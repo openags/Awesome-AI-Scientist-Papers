@@ -224,6 +224,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 <details open>
 <summary>Physical, Robot, Experimentation</summary>
 
+- [System of agentic AI for the discovery of metal–organic frameworks](https://www.nature.com/articles/s43588-026-01058-x), Théo Jaffrelot Inizan et al., Nature Computational Science, 2026
+
 - [Chemistry-infused bandit framework for interpretable autonomous campaign of electrocatalysis](https://www.nature.com/articles/s41467-026-78335-w), Yi-An Lai et al., Nature Communications, 2026
 
 - [Reinforcement learning guided robotic platform that investigates and discovers asymmetric reactions](https://www.nature.com/articles/s41467-026-78271-9), Patryk Klochowicz et al., Nature Communications, 2026
