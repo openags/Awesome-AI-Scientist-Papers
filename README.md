@@ -27,6 +27,10 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Papers
 
+- [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457), Dhruv Srikanth, Bingchen Zhao, Dixing Xu et al., arXiv, 2026
+
+- [AutoData: Agentic Search for Pre-training Data Selection](https://arxiv.org/abs/2609.19754), Yan Meng, Dhruv Srikanth, Bingchen Zhao et al., arXiv, 2026
+
 - [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918), Raghav Thind, Youran Sun, Ling Liang et al., arXiv, 2025
 
 - [AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876), Kejia Zhang, Youran Sun, Xingyu Ren et al., arXiv, 2026
@@ -424,6 +428,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 - [AgentIdeaBench: Benchmarking Scientific Ideation in the Agent Era](https://arxiv.org/abs/2609.07611), Yunxiang Mo et al., arXiv, 2026
 
 - [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878), Youran Sun, Xingyu Ren, Kejia Zhang et al., arXiv, 2026
+
+- [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](https://arxiv.org/abs/2605.21384), Bingchen Zhao, Dhruv Srikanth, Yuxiang Wu et al., arXiv, 2026
 
 - [MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI](https://arxiv.org/abs/2605.08678), Bohan Lyu et al., arXiv, 2026
 
