@@ -407,6 +407,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Benchmark
 
+- [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093), Lang Gao, Shangxuan Chen, Jinghui Zhang et al., arXiv, 2026
+
 - [Scientist World: Grow a Research World for AI-Scientists](https://arxiv.org/abs/2611.08478), Taiming Lu, Sachin Konan, Zhuang Liu, arXiv, 2026
 
 - [Can Large Language Models Review the Scientific Literature? A Test Against a 102-Article Benchmark](https://arxiv.org/abs/2611.05459), Abdullah Al Kalbani et al., arXiv, 2026
