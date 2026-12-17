@@ -142,6 +142,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 - [How AI Agents Discover Scientific Equations: From Hydrotope Rediscovery to New Water-Wave Amplitudes](https://arxiv.org/abs/2610.00435), Zihan Zhou, Digvijay Wadekar, Matias Zaldarriaga, arXiv, 2026
 
+- [Dr. Claw: An AI Scientist Workspace for Vibe Research](https://arxiv.org/abs/2609.00365), Dingjie Song, Hanrong Zhang, Dawei Liu et al., EMNLP System Demonstrations, 2026
+
 - [The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development](https://www.science.org/doi/10.1126/science.aeg6779), Harrison G. Zhang et al., Science, 2026
 
 - [Discovering algorithms with computational language processing](https://www.science.org/doi/10.1126/sciadv.aea4216), Théo Bourdais et al., Science Advances, 2026
