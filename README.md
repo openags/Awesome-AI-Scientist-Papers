@@ -186,6 +186,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 - [AutoZyme: An Autonomous Agentic Framework to Optimize Bioinformatics Software](https://www.biorxiv.org/content/10.64898/2026.06.12.731250v1), Elliot Xie et al., bioRxiv, 2026
 
+- [AION: Next-Generation Tasks and Practical Harness for Time Series](https://arxiv.org/abs/2605.25045), Tianxiang Zhan, Xiaobao Song, Tong Guan et al., arXiv, 2026
+
 - [An AI Co-Data-Scientist for Prioritizing Candidate Biomarkers from Wearable Sensor Data](https://arxiv.org/abs/2604.14615), Yubin Kim et al., arXiv, 2026
 
 - [An AI system to help scientists write expert-level empirical software](https://www.nature.com/articles/s41586-026-10658-6), Eser Aygün et al., Nature, 2026
