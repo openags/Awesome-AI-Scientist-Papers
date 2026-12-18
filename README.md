@@ -27,6 +27,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Papers
 
+- [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399), Luca Würker, arXiv, 2026
+
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457), Dhruv Srikanth, Bingchen Zhao, Dixing Xu et al., arXiv, 2026
 
 - [AutoData: Agentic Search for Pre-training Data Selection](https://arxiv.org/abs/2609.19754), Yan Meng, Dhruv Srikanth, Bingchen Zhao et al., arXiv, 2026
