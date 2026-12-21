@@ -86,6 +86,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 <details open>
 <summary>Proposal, Idea Generation</summary>
 
+- [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](https://arxiv.org/abs/2612.28704), Nuo Chen, Qian Wang, Bingsheng He et al., arXiv, 2026
+
 - [The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions](https://arxiv.org/abs/2603.01092), Alejandro H. Artiles, Martin Weiss, Levin Brinkmann et al., NeurIPS, 2026
 
 - [XunZi, an AI biologist, reveals disease-modifying targets](https://www.nature.com/articles/s41551-026-01769-6), Xinhe Huang et al., Nature Biomedical Engineering, 2026
