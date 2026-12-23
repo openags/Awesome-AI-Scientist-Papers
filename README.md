@@ -27,6 +27,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Papers
 
+- [Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781), T.J. Barton, DX Research Group, arXiv, 2026
+
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457), Dhruv Srikanth, Bingchen Zhao, Dixing Xu et al., arXiv, 2026
 
 - [AutoData: Agentic Search for Pre-training Data Selection](https://arxiv.org/abs/2609.19754), Yan Meng, Dhruv Srikanth, Bingchen Zhao et al., arXiv, 2026
