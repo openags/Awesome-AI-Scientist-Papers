@@ -27,6 +27,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Papers
 
+- [When should a rejected training run get another chance? Allocating a fixed budget between search and confirmation](https://doi.org/10.5281/zenodo.25627714), Nazeeh Abdul-Hadi, Zenodo Preprint, 2026 ([code](https://github.com/nazeeh111/AutoResearch-X))
+
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457), Dhruv Srikanth, Bingchen Zhao, Dixing Xu et al., arXiv, 2026
 
 - [AutoData: Agentic Search for Pre-training Data Selection](https://arxiv.org/abs/2609.19754), Yan Meng, Dhruv Srikanth, Bingchen Zhao et al., arXiv, 2026
