@@ -88,6 +88,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 <details open>
 <summary>Proposal, Idea Generation</summary>
 
+- [Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?](https://arxiv.org/abs/2612.39205), Nicholas Chen, arXiv, 2026
+
 - [Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution](https://arxiv.org/abs/2612.28704), Nuo Chen, Qian Wang, Bingsheng He et al., arXiv, 2026
 
 - [The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions](https://arxiv.org/abs/2603.01092), Alejandro H. Artiles, Martin Weiss, Levin Brinkmann et al., NeurIPS, 2026
@@ -121,6 +123,12 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 <details open>
 <summary>Virtual, Digital, Agent, Experimentation</summary>
+
+- [LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography](https://www.nature.com/articles/s41467-026-81391-x), Luke Kwan, Tomče Runčevski, Nature Communications, 2026
+
+- [SimMOF: AI agent for automated MOF simulations](https://www.nature.com/articles/s41467-026-80768-2), Jaewoong Lee, Taeun Bae, Jihan Kim, Nature Communications, 2026
+
+- [CAMSPER: a governed agentic AI platform for data-intensive science](https://arxiv.org/abs/2612.39236), Alireza Molaeinezhad et al., arXiv, 2026
 
 - [Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814), Xiangyi Li, Bingran You, Bo Liu et al., arXiv, 2026
 
@@ -420,6 +428,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 
 ## Benchmark
+
+- [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://arxiv.org/abs/2612.37602), Wangyu Feng et al., arXiv, 2026
 
 - [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093), Lang Gao, Shangxuan Chen, Jinghui Zhang et al., arXiv, 2026
 
