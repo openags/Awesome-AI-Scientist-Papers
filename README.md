@@ -27,6 +27,8 @@ Welcome to the **Awesome AI Scientist Papers** repository! This project aims to 
 
 ## Papers
 
+- [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566), Shreyas Fadnavis, Anirudh Rayas, Praitayini Kanakaraj et al., arXiv, 2026 ([Models](https://huggingface.co/shreyas-fadnavis/weight-space-model-pruning), [Article](https://research.bioscope.ai/posts/agentic-weight-space-pruning/))
+
 - [SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies](https://arxiv.org/abs/2612.24627), Haoyang Su, arXiv, 2026 ([Code](https://github.com/Hoyant-Su/SciLineage), [Explorer](https://hoyant-su.github.io/scilineage-demo/?v=4))
 
 - [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457), Dhruv Srikanth, Bingchen Zhao, Dixing Xu et al., arXiv, 2026
